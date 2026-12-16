@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<addon id="resource.images.skin.madnox" version="1.0.4" name="Madnox Skin Image Resources" provider-name="Kittmaster">
+    <requires>
+        <!-- This is the core Kodi requirement for resource addons -->
+        <import addon="kodi.resource" version="1.0.0"/>
+    </requires>
+    
+    <extension point="kodi.resource.images" />
+    
+    <extension point="xbmc.addon.metadata">
+        <summary lang="en_GB">Image resources and extras for the Madnox skin</summary>
+        <description lang="en_GB">This addon contains the extra backgrounds, cdart, icons, and genres required by the Madnox skin. It has been separated to optimize the main skin installation size.</description>
+        <platform>all</platform>
+        <license>GPL-2.0-only AND CC-BY-SA-4.0</license>
+        <forum>https://forum.kodi.tv/forumdisplay.php?fid=314</forum>
+        <source>https://github.com/kittmaster/KittmasterRepo</source>
+        <news>v1.0.4
+- Added the licence file, written the licence as SPDX and saved text files with Unix line endings</news>
+        <assets>
+            <icon>icon.png</icon>
+            <fanart>fanart.jpg</fanart>
+        </assets>
+    </extension>
+</addon>
