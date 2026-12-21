@@ -802,10 +802,6 @@ msgctxt "#215"
 msgid "Soften"
 msgstr "Versag"
 
-msgctxt "#216"
-msgid "Zoom amount"
-msgstr "Zoemhoeveelheid"
-
 msgctxt "#217"
 msgid "Pixel ratio"
 msgstr "Pixel-verhouding"
@@ -2420,6 +2416,11 @@ msgctxt "#626"
 msgid "In progress TV shows"
 msgstr "TV vertonings aan die gang"
 
+#. Label for stretching the displayed video to fill the screen when only a small stretch is needed
+msgctxt "#627"
+msgid "Stretch to fill"
+msgstr ""
+
 msgctxt "#629"
 msgid "View mode"
 msgstr "Aansig modus"
@@ -2437,10 +2438,6 @@ msgstr "Zoem"
 msgctxt "#632"
 msgid "Stretch 4:3"
 msgstr "Rek 4:3"
-
-msgctxt "#633"
-msgid "Wide zoom"
-msgstr "Wye zoem"
 
 #. Label for stretching the displayed video to a 16:9 aspect ratio
 msgctxt "#634"
@@ -2483,10 +2480,6 @@ msgstr ""
 msgctxt "#643"
 msgid "Avoid clipping protection on ReplayGained files"
 msgstr "Verhoed afsny beskerming op TerugspeelAanwins lêers"
-
-msgctxt "#644"
-msgid "Stretch 16:9 - Nonlinear"
-msgstr "Rek 16:9 - Nie-linêer"
 
 msgctxt "#645"
 msgid "Need to unpack a big file. Continue?"
@@ -3488,6 +3481,11 @@ msgstr "Program byvoegsels"
 msgctxt "#1044"
 msgid "Set plug-in thumb"
 msgstr "Stel inprop naeldruk"
+
+#. Entry of the file browser that opens the web browser's folder picker (WebAssembly build)
+msgctxt "#1045"
+msgid "Add folder from this device..."
+msgstr ""
 
 msgctxt "#1046"
 msgid "Access points"
@@ -6082,6 +6080,10 @@ msgctxt "#13427"
 msgid "Allow hardware acceleration - DXVA2"
 msgstr "Laat hardeware versnelling toe - DXVA2"
 
+msgctxt "#13428"
+msgid "Allow hardware acceleration - NVDEC"
+msgstr ""
+
 msgctxt "#13429"
 msgid "Allow hardware acceleration - VTBDecoder"
 msgstr "Laat hardeware versnelling toe - VTBDecoder"
@@ -6348,6 +6350,11 @@ msgstr ""
 #. Blu-ray playlist to it and play it
 msgctxt "#13486"
 msgid "and Play"
+msgstr ""
+
+#. Value of setting with label #36100 "Dither depth"
+msgctxt "#13487"
+msgid "10 bit"
 msgstr ""
 
 msgctxt "#13505"
@@ -12695,8 +12702,8 @@ msgid "Guide"
 msgstr "Gids"
 
 msgctxt "#22021"
-msgid "Minimise black bars"
-msgstr "Minimeer swart stawe"
+msgid "Stretch to fill limit"
+msgstr ""
 
 msgctxt "#22022"
 msgid "Show video files in listings"
@@ -13153,11 +13160,6 @@ msgstr "Helper byvoegsels"
 msgctxt "#24082"
 msgid "Add-on libraries"
 msgstr "Byvoegsel biblioteke"
-
-#. The label in the add-ons manager for information libraries
-msgctxt "#24083"
-msgid "Information libraries"
-msgstr "Inligting biblioteke"
 
 msgctxt "#24084"
 msgid "Add-on installed"
@@ -14862,6 +14864,11 @@ msgctxt "#35012"
 msgid "A new controller has been detected. Configuration can be done at any time in \"Settings -> System Settings -> Input\". Would you like to configure it now?"
 msgstr "'n Nuwe beheerder is bespeur. Konfigurasie kan enige tyd in \"Instellings -> Stelsel Instellings -> Intree\" gedoen word. Wil jy dit nou opstel?"
 
+#. Label of a controller in the peripherals list that is powered by its cable
+msgctxt "#35013"
+msgid "Wired"
+msgstr ""
+
 #. Help text of the button to fix the bug where buttons are skipped in the controller dialog. {0:s} - list of disabled buttons and axes
 msgctxt "#35014"
 msgid "Some controllers have buttons and axes that interfere with mapping. Press these now to disable them:[CR]{0:s}"
@@ -15512,6 +15519,11 @@ msgctxt "#35254"
 msgid "Save the game automatically during game play, if supported. Resume playing where you left off."
 msgstr "Stoor die speletjie outomaties gedurende spel, indien ondersteun. Hervat speel waar op gehou het."
 
+#. Label of the in-game setting that frames the game with its bezel artwork
+msgctxt "#35255"
+msgid "Bezel"
+msgstr ""
+
 #. Error message when a game client fails to install when a game is being launched
 msgctxt "#35256"
 msgid "Failed to install add-on."
@@ -15784,6 +15796,16 @@ msgstr ""
 msgctxt "#35310"
 msgid "Manual"
 msgstr "Handrolies"
+
+#. Label of the setting that shows games with a video filter in HDR
+msgctxt "#35311"
+msgid "Use HDR with video filters"
+msgstr ""
+
+#. Help text of setting with label #35311
+msgctxt "#35312"
+msgid "Shows games that use a video filter, such as a CRT filter, in HDR on a display that supports it. The light that scanlines and phosphor masks take away comes back from the display's extra brightness."
+msgstr ""
 
 # empty strings from id 35313 to 35319
 #. Label of the Cheats button in the game OSD, heading of the cheats dialog, and
@@ -16063,6 +16085,27 @@ msgstr ""
 #. Format for the run-ahead frames slider, e.g. "2 frames"
 msgctxt "#35382"
 msgid "{0:d} frames"
+msgstr ""
+
+# empty strings from id 35383 to 35399
+#. Heading of the notification when a player's controller disconnects during a game
+msgctxt "#35400"
+msgid "Controller disconnected"
+msgstr ""
+
+#. Heading of the notification when a player's controller is low on battery
+msgctxt "#35401"
+msgid "Controller battery low"
+msgstr ""
+
+#. Text of the notification when a player's controller is low on battery. {0} is the player number, {1} the charge in percent
+msgctxt "#35402"
+msgid "Player {0}'s controller has {1}% left"
+msgstr ""
+
+#. Text of the notification when a player's controller disconnects during a game. {} is the player number
+msgctxt "#35403"
+msgid "Player {}'s controller has gone. The game is paused."
 msgstr ""
 
 #. connection state "host unreachable"
@@ -16733,6 +16776,11 @@ msgctxt "#36158"
 msgid "Enable DXVA2 hardware decoding of video files."
 msgstr "Stel DXVA2 hardeware dekodering van video lêers in staat."
 
+#. Description of setting with label #13428 "Allow hardware acceleration - NVDEC"
+msgctxt "#36159"
+msgid "Enable NVDEC hardware decoding of video files on NVIDIA graphics. Frames stay in GPU memory (CUDA-GL interop)."
+msgstr ""
+
 #. Description of setting with label #13429 "Allow hardware acceleration (VDADecoder)"
 msgctxt "#36160"
 msgid "Enable VTB hardware decoding of video files."
@@ -16783,10 +16831,10 @@ msgctxt "#36169"
 msgid "Select the quality of resampling for cases where the audio output needs to be at a different sampling rate from that used by the source.[CR][Low] Is fast and will have minimal impact on system resources such as the use of the CPU.[CR][Medium] & [High] Will use progressively more system resources."
 msgstr "Kies die kwaliteit van hermonstering vir gevalle waar die oudio uittree by 'n ander monster tempo moet wees as die wat deur die bron gebruik is.[CR][Laag] Is vinnig en sal minimale impak op stelsel hulpbronne hê soos die gebruik van die CPU. [CR][Medium] & [Hoog] Sal progressief meer stelsel bronne gebruik."
 
-#. Description of setting with label #22021 "Minimise black bars"
+#. Description of setting with label #22021 "Stretch to fill limit"
 msgctxt "#36170"
-msgid "Stretch the video up to the set percentage in order to minimise black bars."
-msgstr "Strek die video met tot die gestelde persentasie om swart balke te minimeer."
+msgid "The most the Stretch to fill view mode stretches a video to fill the screen. A video that needs more is left as it is."
+msgstr ""
 
 #. Description of setting with label #173 "Display 4:3 videos as"
 msgctxt "#36171"
@@ -18720,6 +18768,16 @@ msgctxt "#36642"
 msgid "No orphaned add-ons to remove."
 msgstr "Geen wees byvoegsels om te verwyder nie."
 
+#. Label of a setting to show pictures that have HDR information in HDR
+msgctxt "#36643"
+msgid "Show HDR pictures in HDR"
+msgstr ""
+
+#. Description of setting with label #36643 "Show HDR pictures in HDR"
+msgctxt "#36644"
+msgid "Switch an HDR display to HDR for pictures that have HDR information, such as Ultra HDR photos from phones. It stays in HDR for the rest of the slideshow. A slideshow with videos in it isn't shown in HDR, as the display would change mode at every video. Moving photos don't play their clip while it's in HDR."
+msgstr ""
+
 # empty strings from id 36643 to 36644
 #. Label of setting "Pictures -> Slideshow -> Show date and time metadata on screen"
 msgctxt "#36645"
@@ -18824,6 +18882,23 @@ msgstr "Liedjie"
 msgctxt "#36921"
 msgid "songs"
 msgstr "Liedjies"
+
+msgctxt "#36922"
+msgid "Colour range"
+msgstr ""
+
+msgctxt "#36923"
+msgid "Full (0-255)"
+msgstr ""
+
+msgctxt "#36924"
+msgid "Limited (16-235)"
+msgstr ""
+
+#. Help text for setting "Colour range" of label #36922
+msgctxt "#36925"
+msgid "Colour range of the video output. \"Auto\" hands the choice back to the graphics driver. \"Full\" and \"Limited\" tell the driver to output that range and signal it to the display, where the driver supports it. Without driver support, Kodi converts to limited range itself when Limited is selected. Choose the range your display expects: limited for a regular HDMI TV, full for a PC monitor or a display with a full range mode."
+msgstr ""
 
 msgctxt "#37000"
 msgid "(Visually impaired)"
@@ -19708,14 +19783,6 @@ msgstr "Hierdie voorsien toegang tot waar musiek bronne bygevoeg kan word en and
 msgctxt "#39007"
 msgid "This provides access to where picture sources can be added and otherwise managed."
 msgstr "Hierdie voorsien toegang tot waar prent bronne bygevoeg kan word en andersins bestuur word."
-
-msgctxt "#39008"
-msgid "Zoom - 120% width"
-msgstr "Zoem - 120% wydte"
-
-msgctxt "#39009"
-msgid "Zoom - 110% width"
-msgstr "Zoem - 110% wydte"
 
 msgctxt "#39010"
 msgid "Select sort method"
@@ -21377,6 +21444,53 @@ msgstr ""
 msgctxt "#40866"
 msgid "What to report for a title whose picture changes shape partway through."
 msgstr ""
+
+#. A disc playlist's default audio language in its description, eg. 'English Audio'
+msgctxt "#40867"
+msgid "{0:s} Audio"
+msgstr ""
+
+#. A disc playlist's default subtitle language in its description, eg. 'English Subtitles'
+msgctxt "#40868"
+msgid "{0:s} Subtitles"
+msgstr ""
+
+#. Error message when browsing a repository that has no directory serving this version of Kodi
+msgctxt "#40869"
+msgid "The repository does not support this version of Kodi."
+msgstr ""
+
+#~ msgctxt "#216"
+#~ msgid "Zoom amount"
+#~ msgstr "Zoemhoeveelheid"
+
+#~ msgctxt "#633"
+#~ msgid "Wide zoom"
+#~ msgstr "Wye zoem"
+
+#~ msgctxt "#644"
+#~ msgid "Stretch 16:9 - Nonlinear"
+#~ msgstr "Rek 16:9 - Nie-linêer"
+
+#~ msgctxt "#22021"
+#~ msgid "Minimise black bars"
+#~ msgstr "Minimeer swart stawe"
+
+#~ msgctxt "#24083"
+#~ msgid "Information libraries"
+#~ msgstr "Inligting biblioteke"
+
+#~ msgctxt "#36170"
+#~ msgid "Stretch the video up to the set percentage in order to minimise black bars."
+#~ msgstr "Strek die video met tot die gestelde persentasie om swart balke te minimeer."
+
+#~ msgctxt "#39008"
+#~ msgid "Zoom - 120% width"
+#~ msgstr "Zoem - 120% wydte"
+
+#~ msgctxt "#39009"
+#~ msgid "Zoom - 110% width"
+#~ msgstr "Zoem - 110% wydte"
 
 #~ msgctxt "#40205"
 #~ msgid "Select scanner action for video extras in \"extras\" folder.[CR][Enabled] Scan video extras like regular videos.[CR][Disabled] Add video extras to library for associated video."

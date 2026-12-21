@@ -4,15 +4,15 @@ msgstr ""
 "Project-Id-Version: KODI Main\n"
 "Report-Msgid-Bugs-To: https://github.com/xbmc/xbmc/issues/\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"PO-Revision-Date: 2026-11-09 12:38+0000\n"
-"Last-Translator: Feruk <feruk.v@gmail.com>\n"
+"PO-Revision-Date: 2026-12-21 09:52+0000\n"
+"Last-Translator: Pavlo Marianov <acid@jack.kyiv.ua>\n"
 "Language-Team: Ukrainian <https://kodi.weblate.cloud/projects/kodi-core/kodi-main/uk_ua/>\n"
 "Language: uk_ua\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Generator: Weblate 2026.11.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "#0"
 msgid "Programs"
@@ -801,10 +801,6 @@ msgstr "Калібрування відео"
 msgctxt "#215"
 msgid "Soften"
 msgstr "Згладжування"
-
-msgctxt "#216"
-msgid "Zoom amount"
-msgstr "Ступінь масштабування"
 
 msgctxt "#217"
 msgid "Pixel ratio"
@@ -2420,6 +2416,11 @@ msgctxt "#626"
 msgid "In progress TV shows"
 msgstr "Серіали, що переглядаються"
 
+#. Label for stretching the displayed video to fill the screen when only a small stretch is needed
+msgctxt "#627"
+msgid "Stretch to fill"
+msgstr ""
+
 msgctxt "#629"
 msgid "View mode"
 msgstr "Режим перегляду"
@@ -2437,10 +2438,6 @@ msgstr "Збільшення"
 msgctxt "#632"
 msgid "Stretch 4:3"
 msgstr "Розтягнутий 4:3"
-
-msgctxt "#633"
-msgid "Wide zoom"
-msgstr "Розтягнутий"
 
 #. Label for stretching the displayed video to a 16:9 aspect ratio
 msgctxt "#634"
@@ -2483,10 +2480,6 @@ msgstr "Підсилювання для файлів без інформації
 msgctxt "#643"
 msgid "Avoid clipping protection on ReplayGained files"
 msgstr "Уникати спотворення файлів із ReplayGain"
-
-msgctxt "#644"
-msgid "Stretch 16:9 - Nonlinear"
-msgstr "Нелінійн. розтягнутий 16:9"
 
 msgctxt "#645"
 msgid "Need to unpack a big file. Continue?"
@@ -3488,6 +3481,11 @@ msgstr "Програмні додатки"
 msgctxt "#1044"
 msgid "Set plug-in thumb"
 msgstr "Встановити ескіз для додатка"
+
+#. Entry of the file browser that opens the web browser's folder picker (WebAssembly build)
+msgctxt "#1045"
+msgid "Add folder from this device..."
+msgstr ""
 
 msgctxt "#1046"
 msgid "Access points"
@@ -6083,6 +6081,10 @@ msgctxt "#13427"
 msgid "Allow hardware acceleration - DXVA2"
 msgstr "Увімкнути апаратне прискорення — DXVA2"
 
+msgctxt "#13428"
+msgid "Allow hardware acceleration - NVDEC"
+msgstr ""
+
 msgctxt "#13429"
 msgid "Allow hardware acceleration - VTBDecoder"
 msgstr "Увімкнути апаратне прискорення — VTBDecoder"
@@ -6350,6 +6352,11 @@ msgstr "і зберегти"
 msgctxt "#13486"
 msgid "and Play"
 msgstr "і відтворити"
+
+#. Value of setting with label #36100 "Dither depth"
+msgctxt "#13487"
+msgid "10 bit"
+msgstr ""
 
 msgctxt "#13505"
 msgid "Resample quality"
@@ -12697,8 +12704,8 @@ msgid "Guide"
 msgstr "Програма"
 
 msgctxt "#22021"
-msgid "Minimise black bars"
-msgstr "Зменшити чорні поля"
+msgid "Stretch to fill limit"
+msgstr ""
 
 msgctxt "#22022"
 msgid "Show video files in listings"
@@ -13155,11 +13162,6 @@ msgstr "Допоміжні додатки"
 msgctxt "#24082"
 msgid "Add-on libraries"
 msgstr "Програмні бібліотеки"
-
-#. The label in the add-ons manager for information libraries
-msgctxt "#24083"
-msgid "Information libraries"
-msgstr "Бібліотеки інформації"
 
 msgctxt "#24084"
 msgid "Add-on installed"
@@ -14632,22 +14634,22 @@ msgstr "Надсилати слабкий шум, що запобігти авт
 #. label for setting audiooutput.delayformatchange
 msgctxt "#34131"
 msgid "Wait for the receiver after an audio format change"
-msgstr ""
+msgstr "Очікувати на приймач після зміни формату аудіо"
 
 #. Description of setting with label #34131 "Wait for the receiver after an audio format change"
 msgctxt "#34132"
 msgid "Hold playback while a receiver locks on to a new audio format, so the start of a film is not lost. Applies when the format on the wire changes. A maximum, not a fixed wait."
-msgstr ""
+msgstr "Призупинити відтворення, поки приймач перемикається на новий аудіоформат, щоб не було втрачено початок фільму. Застосовується при зміні формату аудіосигналу. Максимальний час очікування необмежений."
 
 #. label for setting audiooutput.silencefiller
 msgctxt "#34133"
 msgid "Repeat the last audio frame while waiting"
-msgstr ""
+msgstr "Під час очікування повторювати останній фрагмент аудіо"
 
 #. Description of setting with label #34133 "Repeat the last audio frame while waiting"
 msgctxt "#34134"
 msgid "Keeps a valid frame on the wire during the wait above, so the receiver does not lose the format and have to find it again. Has no effect with the AudioTrack (RAW) device."
-msgstr ""
+msgstr "Зберігає дійсний фрагмент аудіосигналу під час очікування, щоб приймач не втратив формат і був змушений шукати його знову. Не впливає на пристрій AudioTrack (RAW)."
 
 #. Indicates if Audio Engine should include lfe when downmixing
 msgctxt "#34114"
@@ -14863,6 +14865,11 @@ msgstr "Виявлено новий контролер"
 msgctxt "#35012"
 msgid "A new controller has been detected. Configuration can be done at any time in \"Settings -> System Settings -> Input\". Would you like to configure it now?"
 msgstr "Виявлено новий контролер. Його можна налаштувати в розділі \"Налаштування -> Системні налаштування -> Введення\". Налаштувати зараз?"
+
+#. Label of a controller in the peripherals list that is powered by its cable
+msgctxt "#35013"
+msgid "Wired"
+msgstr ""
 
 #. Help text of the button to fix the bug where buttons are skipped in the controller dialog. {0:s} - list of disabled buttons and axes
 msgctxt "#35014"
@@ -15514,6 +15521,11 @@ msgctxt "#35254"
 msgid "Save the game automatically during game play, if supported. Resume playing where you left off."
 msgstr "Автоматично зберігати хід гри, якщо ця функція підтримується. Дає змогу продовжити гру з місця, де ви її залишили."
 
+#. Label of the in-game setting that frames the game with its bezel artwork
+msgctxt "#35255"
+msgid "Bezel"
+msgstr ""
+
 #. Error message when a game client fails to install when a game is being launched
 msgctxt "#35256"
 msgid "Failed to install add-on."
@@ -15786,6 +15798,16 @@ msgstr "Перемотування назад"
 msgctxt "#35310"
 msgid "Manual"
 msgstr "Вручну"
+
+#. Label of the setting that shows games with a video filter in HDR
+msgctxt "#35311"
+msgid "Use HDR with video filters"
+msgstr ""
+
+#. Help text of setting with label #35311
+msgctxt "#35312"
+msgid "Shows games that use a video filter, such as a CRT filter, in HDR on a display that supports it. The light that scanlines and phosphor masks take away comes back from the display's extra brightness."
+msgstr ""
 
 # empty strings from id 35313 to 35319
 #. Label of the Cheats button in the game OSD, heading of the cheats dialog, and
@@ -16066,6 +16088,27 @@ msgstr "Кожен кадр прибирає один кадр затримки 
 msgctxt "#35382"
 msgid "{0:d} frames"
 msgstr "{0:d} кадрів"
+
+# empty strings from id 35383 to 35399
+#. Heading of the notification when a player's controller disconnects during a game
+msgctxt "#35400"
+msgid "Controller disconnected"
+msgstr ""
+
+#. Heading of the notification when a player's controller is low on battery
+msgctxt "#35401"
+msgid "Controller battery low"
+msgstr ""
+
+#. Text of the notification when a player's controller is low on battery. {0} is the player number, {1} the charge in percent
+msgctxt "#35402"
+msgid "Player {0}'s controller has {1}% left"
+msgstr ""
+
+#. Text of the notification when a player's controller disconnects during a game. {} is the player number
+msgctxt "#35403"
+msgid "Player {}'s controller has gone. The game is paused."
+msgstr ""
 
 #. connection state "host unreachable"
 msgctxt "#35505"
@@ -16735,6 +16778,11 @@ msgctxt "#36158"
 msgid "Enable DXVA2 hardware decoding of video files."
 msgstr "Увімкнути апаратне декодування відео DXVA2."
 
+#. Description of setting with label #13428 "Allow hardware acceleration - NVDEC"
+msgctxt "#36159"
+msgid "Enable NVDEC hardware decoding of video files on NVIDIA graphics. Frames stay in GPU memory (CUDA-GL interop)."
+msgstr ""
+
 #. Description of setting with label #13429 "Allow hardware acceleration (VDADecoder)"
 msgctxt "#36160"
 msgid "Enable VTB hardware decoding of video files."
@@ -16785,10 +16833,10 @@ msgctxt "#36169"
 msgid "Select the quality of resampling for cases where the audio output needs to be at a different sampling rate from that used by the source.[CR][Low] Is fast and will have minimal impact on system resources such as the use of the CPU.[CR][Medium] & [High] Will use progressively more system resources."
 msgstr "Вибрати якість ресемплінґу для випадків, коли частота на виході має відрізнятися від частоти джерела. [CR][Низька] — велика швидкість й низьке навантаження на процесор. [CR][Середня] та [Висока] — пропорційно більше навантаження на процесор."
 
-#. Description of setting with label #22021 "Minimise black bars"
+#. Description of setting with label #22021 "Stretch to fill limit"
 msgctxt "#36170"
-msgid "Stretch the video up to the set percentage in order to minimise black bars."
-msgstr "Розтягти зображення до заданого значення в процентах щоб мінімізувати чорні полоси."
+msgid "The most the Stretch to fill view mode stretches a video to fill the screen. A video that needs more is left as it is."
+msgstr ""
 
 #. Description of setting with label #173 "Display 4:3 videos as"
 msgctxt "#36171"
@@ -18726,6 +18774,16 @@ msgctxt "#36642"
 msgid "No orphaned add-ons to remove."
 msgstr "Неактуальніих додатків для видалення немає."
 
+#. Label of a setting to show pictures that have HDR information in HDR
+msgctxt "#36643"
+msgid "Show HDR pictures in HDR"
+msgstr ""
+
+#. Description of setting with label #36643 "Show HDR pictures in HDR"
+msgctxt "#36644"
+msgid "Switch an HDR display to HDR for pictures that have HDR information, such as Ultra HDR photos from phones. It stays in HDR for the rest of the slideshow. A slideshow with videos in it isn't shown in HDR, as the display would change mode at every video. Moving photos don't play their clip while it's in HDR."
+msgstr ""
+
 # empty strings from id 36643 to 36644
 #. Label of setting "Pictures -> Slideshow -> Show date and time metadata on screen"
 msgctxt "#36645"
@@ -18830,6 +18888,23 @@ msgstr "Пісні"
 msgctxt "#36921"
 msgid "songs"
 msgstr "Пісні"
+
+msgctxt "#36922"
+msgid "Colour range"
+msgstr ""
+
+msgctxt "#36923"
+msgid "Full (0-255)"
+msgstr ""
+
+msgctxt "#36924"
+msgid "Limited (16-235)"
+msgstr ""
+
+#. Help text for setting "Colour range" of label #36922
+msgctxt "#36925"
+msgid "Colour range of the video output. \"Auto\" hands the choice back to the graphics driver. \"Full\" and \"Limited\" tell the driver to output that range and signal it to the display, where the driver supports it. Without driver support, Kodi converts to limited range itself when Limited is selected. Choose the range your display expects: limited for a regular HDMI TV, full for a PC monitor or a display with a full range mode."
+msgstr ""
 
 # empty strings from id 36922 to 36999
 msgctxt "#37000"
@@ -19723,14 +19798,6 @@ msgstr "Додавання джерел музичних файлів та ке�
 msgctxt "#39007"
 msgid "This provides access to where picture sources can be added and otherwise managed."
 msgstr "Додавання джерел фотографій та керування ними."
-
-msgctxt "#39008"
-msgid "Zoom - 120% width"
-msgstr "Збільшення – 120% по ширині"
-
-msgctxt "#39009"
-msgid "Zoom - 110% width"
-msgstr "Збільшення – 110% по ширині"
 
 msgctxt "#39010"
 msgid "Select sort method"
@@ -21394,6 +21461,53 @@ msgstr ""
 msgctxt "#40866"
 msgid "What to report for a title whose picture changes shape partway through."
 msgstr ""
+
+#. A disc playlist's default audio language in its description, eg. 'English Audio'
+msgctxt "#40867"
+msgid "{0:s} Audio"
+msgstr ""
+
+#. A disc playlist's default subtitle language in its description, eg. 'English Subtitles'
+msgctxt "#40868"
+msgid "{0:s} Subtitles"
+msgstr ""
+
+#. Error message when browsing a repository that has no directory serving this version of Kodi
+msgctxt "#40869"
+msgid "The repository does not support this version of Kodi."
+msgstr ""
+
+#~ msgctxt "#216"
+#~ msgid "Zoom amount"
+#~ msgstr "Ступінь масштабування"
+
+#~ msgctxt "#633"
+#~ msgid "Wide zoom"
+#~ msgstr "Розтягнутий"
+
+#~ msgctxt "#644"
+#~ msgid "Stretch 16:9 - Nonlinear"
+#~ msgstr "Нелінійн. розтягнутий 16:9"
+
+#~ msgctxt "#22021"
+#~ msgid "Minimise black bars"
+#~ msgstr "Зменшити чорні поля"
+
+#~ msgctxt "#24083"
+#~ msgid "Information libraries"
+#~ msgstr "Бібліотеки інформації"
+
+#~ msgctxt "#36170"
+#~ msgid "Stretch the video up to the set percentage in order to minimise black bars."
+#~ msgstr "Розтягти зображення до заданого значення в процентах щоб мінімізувати чорні полоси."
+
+#~ msgctxt "#39008"
+#~ msgid "Zoom - 120% width"
+#~ msgstr "Збільшення – 120% по ширині"
+
+#~ msgctxt "#39009"
+#~ msgid "Zoom - 110% width"
+#~ msgstr "Збільшення – 110% по ширині"
 
 #~ msgctxt "#35304"
 #~ msgid "Allow achievements you have already earned to be triggered again.[CR][CR]Applies the next time you load the game."
