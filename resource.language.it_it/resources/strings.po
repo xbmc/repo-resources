@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: KODI Main\n"
 "Report-Msgid-Bugs-To: https://github.com/xbmc/xbmc/issues/\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"PO-Revision-Date: 2026-11-14 17:21+0000\n"
+"PO-Revision-Date: 2026-12-20 21:29+0000\n"
 "Last-Translator: Massimo Pissarello <mapi68@gmail.com>\n"
 "Language-Team: Italian <https://kodi.weblate.cloud/projects/kodi-core/kodi-main/it_it/>\n"
 "Language: it_it\n"
@@ -12,7 +12,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.11.2\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "#0"
 msgid "Programs"
@@ -801,10 +801,6 @@ msgstr "Calibrazione video"
 msgctxt "#215"
 msgid "Soften"
 msgstr "Ammorbidisci"
-
-msgctxt "#216"
-msgid "Zoom amount"
-msgstr "Livello di zoom"
 
 msgctxt "#217"
 msgid "Pixel ratio"
@@ -2420,6 +2416,11 @@ msgctxt "#626"
 msgid "In progress TV shows"
 msgstr "Serie TV non terminate"
 
+#. Label for stretching the displayed video to fill the screen when only a small stretch is needed
+msgctxt "#627"
+msgid "Stretch to fill"
+msgstr ""
+
 msgctxt "#629"
 msgid "View mode"
 msgstr "Modalità di visualizzazione"
@@ -2437,10 +2438,6 @@ msgstr "Zoom"
 msgctxt "#632"
 msgid "Stretch 4:3"
 msgstr "Forza 4:3"
-
-msgctxt "#633"
-msgid "Wide zoom"
-msgstr "Zoom ampio"
 
 #. Label for stretching the displayed video to a 16:9 aspect ratio
 msgctxt "#634"
@@ -2483,10 +2480,6 @@ msgstr "Preamplificatore per file senza informazioni ReplayGain"
 msgctxt "#643"
 msgid "Avoid clipping protection on ReplayGained files"
 msgstr "Evita protezione clipping sui file con ReplayGain"
-
-msgctxt "#644"
-msgid "Stretch 16:9 - Nonlinear"
-msgstr "Allungato 16:9 - Non lineare"
 
 msgctxt "#645"
 msgid "Need to unpack a big file. Continue?"
@@ -3488,6 +3481,11 @@ msgstr "Add-on programmi"
 msgctxt "#1044"
 msgid "Set plug-in thumb"
 msgstr "Imposta anteprima plugin"
+
+#. Entry of the file browser that opens the web browser's folder picker (WebAssembly build)
+msgctxt "#1045"
+msgid "Add folder from this device..."
+msgstr ""
 
 msgctxt "#1046"
 msgid "Access points"
@@ -6080,6 +6078,10 @@ msgctxt "#13427"
 msgid "Allow hardware acceleration - DXVA2"
 msgstr "Usa accelerazione hardware - DXVA2"
 
+msgctxt "#13428"
+msgid "Allow hardware acceleration - NVDEC"
+msgstr ""
+
 msgctxt "#13429"
 msgid "Allow hardware acceleration - VTBDecoder"
 msgstr "Usa accelerazione hardware - VTBDecoder"
@@ -6347,6 +6349,11 @@ msgstr "e salva"
 msgctxt "#13486"
 msgid "and Play"
 msgstr "e riproduci"
+
+#. Value of setting with label #36100 "Dither depth"
+msgctxt "#13487"
+msgid "10 bit"
+msgstr ""
 
 msgctxt "#13505"
 msgid "Resample quality"
@@ -12693,8 +12700,8 @@ msgid "Guide"
 msgstr "Guida"
 
 msgctxt "#22021"
-msgid "Minimise black bars"
-msgstr "Riduci al minimo le barre nere"
+msgid "Stretch to fill limit"
+msgstr ""
 
 msgctxt "#22022"
 msgid "Show video files in listings"
@@ -13151,11 +13158,6 @@ msgstr "Assistente add-on"
 msgctxt "#24082"
 msgid "Add-on libraries"
 msgstr "Add-on librerie"
-
-#. The label in the add-ons manager for information libraries
-msgctxt "#24083"
-msgid "Information libraries"
-msgstr "Librerie informazioni"
 
 msgctxt "#24084"
 msgid "Add-on installed"
@@ -14856,6 +14858,11 @@ msgctxt "#35012"
 msgid "A new controller has been detected. Configuration can be done at any time in \"Settings -> System Settings -> Input\". Would you like to configure it now?"
 msgstr "È stato rilevato un nuovo controller. La configurazione può essere effettuata in qualsiasi momento in \"Impostazioni -> Impostazioni sistema -> Ingresso\". Vuoi configurarlo ora?"
 
+#. Label of a controller in the peripherals list that is powered by its cable
+msgctxt "#35013"
+msgid "Wired"
+msgstr ""
+
 #. Help text of the button to fix the bug where buttons are skipped in the controller dialog. {0:s} - list of disabled buttons and axes
 msgctxt "#35014"
 msgid "Some controllers have buttons and axes that interfere with mapping. Press these now to disable them:[CR]{0:s}"
@@ -15505,6 +15512,11 @@ msgctxt "#35254"
 msgid "Save the game automatically during game play, if supported. Resume playing where you left off."
 msgstr "Salva la partita automaticamente durante il gioco, se supportato. Riprendi la partita da dove l'avevi lasciata."
 
+#. Label of the in-game setting that frames the game with its bezel artwork
+msgctxt "#35255"
+msgid "Bezel"
+msgstr ""
+
 #. Error message when a game client fails to install when a game is being launched
 msgctxt "#35256"
 msgid "Failed to install add-on."
@@ -15777,6 +15789,16 @@ msgstr "Riavvolgimento"
 msgctxt "#35310"
 msgid "Manual"
 msgstr "Manuale"
+
+#. Label of the setting that shows games with a video filter in HDR
+msgctxt "#35311"
+msgid "Use HDR with video filters"
+msgstr ""
+
+#. Help text of setting with label #35311
+msgctxt "#35312"
+msgid "Shows games that use a video filter, such as a CRT filter, in HDR on a display that supports it. The light that scanlines and phosphor masks take away comes back from the display's extra brightness."
+msgstr ""
 
 # empty strings from id 35313 to 35319
 #. Label of the Cheats button in the game OSD, heading of the cheats dialog, and
@@ -16057,6 +16079,27 @@ msgstr "Ogni fotogramma elimina un fotogramma di ritardo, finché il gioco ne ha
 msgctxt "#35382"
 msgid "{0:d} frames"
 msgstr "{0:d} fotogrammi"
+
+# empty strings from id 35383 to 35399
+#. Heading of the notification when a player's controller disconnects during a game
+msgctxt "#35400"
+msgid "Controller disconnected"
+msgstr ""
+
+#. Heading of the notification when a player's controller is low on battery
+msgctxt "#35401"
+msgid "Controller battery low"
+msgstr ""
+
+#. Text of the notification when a player's controller is low on battery. {0} is the player number, {1} the charge in percent
+msgctxt "#35402"
+msgid "Player {0}'s controller has {1}% left"
+msgstr ""
+
+#. Text of the notification when a player's controller disconnects during a game. {} is the player number
+msgctxt "#35403"
+msgid "Player {}'s controller has gone. The game is paused."
+msgstr ""
 
 #. connection state "host unreachable"
 msgctxt "#35505"
@@ -16726,6 +16769,11 @@ msgctxt "#36158"
 msgid "Enable DXVA2 hardware decoding of video files."
 msgstr "Abilita la decodifica hardware DXVA2 dei file video."
 
+#. Description of setting with label #13428 "Allow hardware acceleration - NVDEC"
+msgctxt "#36159"
+msgid "Enable NVDEC hardware decoding of video files on NVIDIA graphics. Frames stay in GPU memory (CUDA-GL interop)."
+msgstr ""
+
 #. Description of setting with label #13429 "Allow hardware acceleration (VDADecoder)"
 msgctxt "#36160"
 msgid "Enable VTB hardware decoding of video files."
@@ -16776,10 +16824,10 @@ msgctxt "#36169"
 msgid "Select the quality of resampling for cases where the audio output needs to be at a different sampling rate from that used by the source.[CR][Low] Is fast and will have minimal impact on system resources such as the use of the CPU.[CR][Medium] & [High] Will use progressively more system resources."
 msgstr "Seleziona la qualità del ricampionamento per i casi in cui l'uscita audio deve avere una frequenza di campionamento diversa da quella usata dalla sorgente.[CR][Basso] È veloce e avrà un impatto minimo sulle risorse di sistema come l'uso della CPU.[CR][Medio] e [Alto] Useranno progressivamente più risorse di sistema."
 
-#. Description of setting with label #22021 "Minimise black bars"
+#. Description of setting with label #22021 "Stretch to fill limit"
 msgctxt "#36170"
-msgid "Stretch the video up to the set percentage in order to minimise black bars."
-msgstr "Allunga il video fino alla percentuale impostata per ridurre al minimo le barre nere."
+msgid "The most the Stretch to fill view mode stretches a video to fill the screen. A video that needs more is left as it is."
+msgstr ""
 
 #. Description of setting with label #173 "Display 4:3 videos as"
 msgctxt "#36171"
@@ -18715,6 +18763,16 @@ msgctxt "#36642"
 msgid "No orphaned add-ons to remove."
 msgstr "Nessun add-on orfano da rimuovere."
 
+#. Label of a setting to show pictures that have HDR information in HDR
+msgctxt "#36643"
+msgid "Show HDR pictures in HDR"
+msgstr ""
+
+#. Description of setting with label #36643 "Show HDR pictures in HDR"
+msgctxt "#36644"
+msgid "Switch an HDR display to HDR for pictures that have HDR information, such as Ultra HDR photos from phones. It stays in HDR for the rest of the slideshow. A slideshow with videos in it isn't shown in HDR, as the display would change mode at every video. Moving photos don't play their clip while it's in HDR."
+msgstr ""
+
 # empty strings from id 36643 to 36644
 #. Label of setting "Pictures -> Slideshow -> Show date and time metadata on screen"
 msgctxt "#36645"
@@ -18819,6 +18877,23 @@ msgstr "brano"
 msgctxt "#36921"
 msgid "songs"
 msgstr "brani"
+
+msgctxt "#36922"
+msgid "Colour range"
+msgstr ""
+
+msgctxt "#36923"
+msgid "Full (0-255)"
+msgstr ""
+
+msgctxt "#36924"
+msgid "Limited (16-235)"
+msgstr ""
+
+#. Help text for setting "Colour range" of label #36922
+msgctxt "#36925"
+msgid "Colour range of the video output. \"Auto\" hands the choice back to the graphics driver. \"Full\" and \"Limited\" tell the driver to output that range and signal it to the display, where the driver supports it. Without driver support, Kodi converts to limited range itself when Limited is selected. Choose the range your display expects: limited for a regular HDMI TV, full for a PC monitor or a display with a full range mode."
+msgstr ""
 
 msgctxt "#37000"
 msgid "(Visually impaired)"
@@ -19703,14 +19778,6 @@ msgctxt "#39007"
 msgid "This provides access to where picture sources can be added and otherwise managed."
 msgstr "Fornisce accesso a dove possono essere aggiunte le sorgenti immagini e altrimenti gestite."
 
-msgctxt "#39008"
-msgid "Zoom - 120% width"
-msgstr "Zoom - 120% larghezza"
-
-msgctxt "#39009"
-msgid "Zoom - 110% width"
-msgstr "Zoom - 110% larghezza"
-
 msgctxt "#39010"
 msgid "Select sort method"
 msgstr "Seleziona metodo ordinamento"
@@ -20377,12 +20444,12 @@ msgstr "Usa le estensioni Dolby Vision del sistema per visualizzare correttament
 #. Label of the setting that plays videos through the web browser's own player
 msgctxt "#39220"
 msgid "Use the browser's video player"
-msgstr ""
+msgstr "Usa il lettore video del browser"
 
 #. Description of setting with label #39220 "Use the browser's video player"
 msgctxt "#39221"
 msgid "Play videos through the browser's own video player when it supports the format. It can decode in hardware and show HDR on an HDR display, but Kodi's video settings do not apply to it."
-msgstr ""
+msgstr "Riproduci i video tramite il lettore integrato del browser, quando quest'ultimo supporta il formato. È possibile sfruttare la decodifica hardware e visualizzare contenuti HDR su uno schermo HDR, ma le impostazioni video di Kodi non si applicano a tale modalità."
 
 # empty strings from id 39211 to 39899
 #. List formatting: pattern used to join a list of exactly two items, e.g. "A and B"
@@ -21370,6 +21437,53 @@ msgstr "Contenuti con proporzioni variabili"
 msgctxt "#40866"
 msgid "What to report for a title whose picture changes shape partway through."
 msgstr "Cosa segnalare per un titolo la cui immagine cambia forma a metà."
+
+#. A disc playlist's default audio language in its description, eg. 'English Audio'
+msgctxt "#40867"
+msgid "{0:s} Audio"
+msgstr ""
+
+#. A disc playlist's default subtitle language in its description, eg. 'English Subtitles'
+msgctxt "#40868"
+msgid "{0:s} Subtitles"
+msgstr ""
+
+#. Error message when browsing a repository that has no directory serving this version of Kodi
+msgctxt "#40869"
+msgid "The repository does not support this version of Kodi."
+msgstr ""
+
+#~ msgctxt "#216"
+#~ msgid "Zoom amount"
+#~ msgstr "Livello di zoom"
+
+#~ msgctxt "#633"
+#~ msgid "Wide zoom"
+#~ msgstr "Zoom ampio"
+
+#~ msgctxt "#644"
+#~ msgid "Stretch 16:9 - Nonlinear"
+#~ msgstr "Allungato 16:9 - Non lineare"
+
+#~ msgctxt "#22021"
+#~ msgid "Minimise black bars"
+#~ msgstr "Riduci al minimo le barre nere"
+
+#~ msgctxt "#24083"
+#~ msgid "Information libraries"
+#~ msgstr "Librerie informazioni"
+
+#~ msgctxt "#36170"
+#~ msgid "Stretch the video up to the set percentage in order to minimise black bars."
+#~ msgstr "Allunga il video fino alla percentuale impostata per ridurre al minimo le barre nere."
+
+#~ msgctxt "#39008"
+#~ msgid "Zoom - 120% width"
+#~ msgstr "Zoom - 120% larghezza"
+
+#~ msgctxt "#39009"
+#~ msgid "Zoom - 110% width"
+#~ msgstr "Zoom - 110% larghezza"
 
 #~ msgctxt "#35304"
 #~ msgid "Allow achievements you have already earned to be triggered again.[CR][CR]Applies the next time you load the game."
