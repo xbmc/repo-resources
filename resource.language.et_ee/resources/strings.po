@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: KODI Main\n"
 "Report-Msgid-Bugs-To: https://github.com/xbmc/xbmc/issues/\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"PO-Revision-Date: 2026-10-28 09:11+0000\n"
+"PO-Revision-Date: 2026-12-31 17:12+0000\n"
 "Last-Translator: rimasx <riks_12@hot.ee>\n"
 "Language-Team: Estonian <https://kodi.weblate.cloud/projects/kodi-core/kodi-main/et_ee/>\n"
 "Language: et_ee\n"
@@ -12,7 +12,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.10.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "#0"
 msgid "Programs"
@@ -2419,7 +2419,7 @@ msgstr "Jooksvad sarjad"
 #. Label for stretching the displayed video to fill the screen when only a small stretch is needed
 msgctxt "#627"
 msgid "Stretch to fill"
-msgstr ""
+msgstr "Venita täitmiseks"
 
 msgctxt "#629"
 msgid "View mode"
@@ -3485,7 +3485,7 @@ msgstr "Määra lisamooduli pisipilt"
 #. Entry of the file browser that opens the web browser's folder picker (WebAssembly build)
 msgctxt "#1045"
 msgid "Add folder from this device..."
-msgstr ""
+msgstr "Lisa kaust sellest seadmest..."
 
 msgctxt "#1046"
 msgid "Access points"
@@ -6080,7 +6080,7 @@ msgstr "Luba riistvaraline kiirendus - DXVA2"
 
 msgctxt "#13428"
 msgid "Allow hardware acceleration - NVDEC"
-msgstr ""
+msgstr "Luba riistvaraline kiirendus - NVDEC"
 
 msgctxt "#13429"
 msgid "Allow hardware acceleration - VTBDecoder"
@@ -6353,7 +6353,7 @@ msgstr "ja esita"
 #. Value of setting with label #36100 "Dither depth"
 msgctxt "#13487"
 msgid "10 bit"
-msgstr ""
+msgstr "10 bitti"
 
 msgctxt "#13505"
 msgid "Resample quality"
@@ -7691,7 +7691,7 @@ msgstr "Sujuv"
 #. Name of the video filter category that holds the filters without a shader
 msgctxt "#16298"
 msgid "Built-in"
-msgstr ""
+msgstr "Sisseehitatud"
 
 msgctxt "#16300"
 msgid "Video scaling method"
@@ -12701,7 +12701,7 @@ msgstr "Telekava"
 
 msgctxt "#22021"
 msgid "Stretch to fill limit"
-msgstr ""
+msgstr "Venita täitmisks piir"
 
 msgctxt "#22022"
 msgid "Show video files in listings"
@@ -13600,12 +13600,12 @@ msgstr "{0:s} paigaldamine"
 #. Event log entry once a video library scan has finished
 msgctxt "#24190"
 msgid "Scan finished: {0:d} added, {1:d} rescanned but already in the library, {2:d} unchanged folders skipped, {3:d} not found, {4:d} failed"
-msgstr ""
+msgstr "Skaneerimine lõpetatud: lisati {0:d}, uuesti skaneeriti (juba meediakogus) {1:d}, vahele jäeti muutmata kaustu {2:d}, ei leitud {3:d}, nurjus {4:d}"
 
 #. Event log entry for an item a video library scan couldn't look up
 msgctxt "#24191"
 msgid "Lookup failed for {0:s}: {1:s}"
-msgstr ""
+msgstr "Otsing nurjus üksuse {0:s} puhul: {1:s}"
 
 #. Used as error message in add-on browser when add-on repository data could not be downloaded
 msgctxt "#24991"
@@ -14628,22 +14628,22 @@ msgstr "Peatamaks helivõimendi minekut ooteseisundisse, saadetakse kuuldamatu m
 #. label for setting audiooutput.delayformatchange
 msgctxt "#34131"
 msgid "Wait for the receiver after an audio format change"
-msgstr ""
+msgstr "Oota vastuvõtjat pärast helivormingu muutmist"
 
 #. Description of setting with label #34131 "Wait for the receiver after an audio format change"
 msgctxt "#34132"
 msgid "Hold playback while a receiver locks on to a new audio format, so the start of a film is not lost. Applies when the format on the wire changes. A maximum, not a fixed wait."
-msgstr ""
+msgstr "Peata taasesitus hetkeks, kuni vastuvõtja uue helivorminguga lukustub, et filmi algus kaduma ei läheks. Rakendub siis, kui edastatav helivorming muutub. Tegemist on maksimaalse, mitte kindla ooteajaga."
 
 #. label for setting audiooutput.silencefiller
 msgctxt "#34133"
 msgid "Repeat the last audio frame while waiting"
-msgstr ""
+msgstr "Korda ootamise ajal viimast helikaadrit"
 
 #. Description of setting with label #34133 "Repeat the last audio frame while waiting"
 msgctxt "#34134"
 msgid "Keeps a valid frame on the wire during the wait above, so the receiver does not lose the format and have to find it again. Has no effect with the AudioTrack (RAW) device."
-msgstr ""
+msgstr "Hoiab ülalmainitud ooteaja jooksul edastuskanalis kehtiva kaadri, et vastuvõtja ei kaotaks helivormingut ega peaks seda uuesti otsima. Ei mõjuta seadet AudioTrack (RAW)."
 
 #. Indicates if Audio Engine should include lfe when downmixing
 msgctxt "#34114"
@@ -14861,7 +14861,7 @@ msgstr "Tuvastati uus juhtseade. Seadistada saab menüüst \"Seaded -> Süsteemi
 #. Label of a controller in the peripherals list that is powered by its cable
 msgctxt "#35013"
 msgid "Wired"
-msgstr ""
+msgstr "Juhtmega"
 
 #. Help text of the button to fix the bug where buttons are skipped in the controller dialog. {0:s} - list of disabled buttons and axes
 msgctxt "#35014"
@@ -15293,7 +15293,7 @@ msgstr "Mängitavus"
 #. Help text for setting "Sync playback to display" of label #13510
 msgctxt "#35202"
 msgid "Run the game in step with the display when their rates are close, and resample its sound to match. This avoids repeated frames and lowers input lag."
-msgstr ""
+msgstr "Käivita mäng ekraani sagedusega sünkroonis, kui nende kaadrisagedused on lähedased, ja sämpli heli uuesti, et see sobituks. See hoiab ära korduvad kaadrid ja vähendab sisendiviidet."
 
 # empty string with id 35202
 msgctxt "#35203"
@@ -15479,12 +15479,12 @@ msgstr "Emulaator „{0:s}“ ei leidnud vajalikke faile, näiteks BIOS-i faile.
 #. Label of setting "Games -> General -> Maximum speed change"
 msgctxt "#35242"
 msgid "Maximum speed change"
-msgstr ""
+msgstr "Maksimaalne kiiruse muutus"
 
 #. Help text for setting "Maximum speed change" of label #35242
 msgctxt "#35243"
 msgid "How far a game's own rate may be from the display's and still run in step with it. Its speed and sound change by up to this much."
-msgstr ""
+msgstr "Kui palju võib mängu enda kaadrisagedus ekraani omast erineda, et see ikka ekraaniga sünkroonis töötaks. Mängu kiirus ja heli muutuvad kuni selle määra ulatuses."
 
 # empty strings from id 35237 to 35248
 #. Button to open the savestate manager from the game OSD
@@ -15515,7 +15515,7 @@ msgstr "Salvesta mängu seis mängimise ajal automaatselt, kui seda toetatakse. 
 #. Label of the in-game setting that frames the game with its bezel artwork
 msgctxt "#35255"
 msgid "Bezel"
-msgstr ""
+msgstr "Raam"
 
 #. Error message when a game client fails to install when a game is being launched
 msgctxt "#35256"
@@ -15728,57 +15728,57 @@ msgstr "Ootel saavutused on edastatud."
 #. Error message shown when trying to load a compressed savestate in an unsupported version of Kodi
 msgctxt "#35298"
 msgid "This savestate is compressed and can't be loaded by this version of Kodi."
-msgstr ""
+msgstr "See salvestusseisund on pakitud ja Kodi see versioon ei saa seda laadida."
 
 #. Shown when the achievements dialog is opened before the game has been identified
 msgctxt "#35299"
 msgid "Still looking this game up..."
-msgstr ""
+msgstr "Seda mängu otsitakse veel…"
 
 #. Shown when hardware rendering fails. {0:s} is the requested API/version, such as "OpenGL 4.3"; {1:s} is the available API, such as "OpenGL".
 msgctxt "#35300"
 msgid "Kodi couldn't initialize {0:s} rendering for this game. This display supports {1:s}."
-msgstr ""
+msgstr "Kodi ei suutnud selle mängu jaoks {0:s} renderdamist käivitada. See ekraan toetab {1:s}."
 
 #. Shown when a game needs the graphics card directly but the display can't provide it
 msgctxt "#35301"
 msgid "Kodi couldn't initialize {0:s} rendering for this game on this display."
-msgstr ""
+msgstr "Kodi ei suutnud sellel ekraanil selle mängu jaoks {0:s} renderdamist käivitada."
 
 #. Help text for the hardcore mode setting
 msgctxt "#35302"
 msgid "Earn achievements worth double points. Rewind, loading save states, slow motion and cheats are unavailable while this is on, and turning it on restarts the game."
-msgstr ""
+msgstr "Teeni saavutusi kahekordsete punktidega. Selle režiimi sisselülitamisel ei ole tagasikerimine, salvestusseisundite laadimine, aegluup ega petukoodid saadaval ning selle lubamine taaskäivitab mängu."
 
 #. Label of the setting that enables RetroAchievements encore mode
 msgctxt "#35303"
 msgid "Encore mode"
-msgstr ""
+msgstr "Encore-režiim"
 
 #. Help text for the encore mode setting
 msgctxt "#35304"
 msgid "Allow achievements you have already earned to be triggered again."
-msgstr ""
+msgstr "Luba juba teenitud saavutuste uuesti käivitamine."
 
 #. Notification shown when hardcore mode refuses something, {0:s} is the feature
 msgctxt "#35305"
 msgid "{0:s} is not available"
-msgstr ""
+msgstr "{0:s} ei ole saadaval"
 
 #. Notification shown when resuming a save state turns hardcore mode off
 msgctxt "#35306"
 msgid "Hardcore mode turned off. Achievements will be earned in casual mode."
-msgstr ""
+msgstr "Hardcore-režiim lülitati välja. Saavutusi teenitakse tavarežiimis."
 
 #. Notification shown when all achievements of a subset are earned, {0:s} is the subset
 msgctxt "#35307"
 msgid "Subset completed"
-msgstr ""
+msgstr "Alamrühm läbitud"
 
 #. Name of the feature hardcore mode refused, used with #35305
 msgctxt "#35308"
 msgid "Loading save states"
-msgstr ""
+msgstr "Salvestusseisundite laadimine"
 
 #. Name of the feature hardcore mode refused, used with #35305
 msgctxt "#35309"
@@ -15793,60 +15793,60 @@ msgstr "Juhend"
 #. Label of the setting that shows games with a video filter in HDR
 msgctxt "#35311"
 msgid "Use HDR with video filters"
-msgstr ""
+msgstr "Kasuta HDR-i koos videofiltritega"
 
 #. Help text of setting with label #35311
 msgctxt "#35312"
 msgid "Shows games that use a video filter, such as a CRT filter, in HDR on a display that supports it. The light that scanlines and phosphor masks take away comes back from the display's extra brightness."
-msgstr ""
+msgstr "Kuvab videofiltrit (nt CRT-filtrit) kasutavaid mänge toetaval ekraanil HDR-is. Valgus, mille skaneerimisjooned ja fosforimaskid maha võtavad, taastub ekraani lisaheleduse arvelt."
 
 # empty strings from id 35313 to 35319
 #. Label of the Cheats button in the game OSD, heading of the cheats dialog, and
 #. of the cheats group in settings
 msgctxt "#35320"
 msgid "Cheats"
-msgstr ""
+msgstr "Petukoodid"
 
 #. Label of the setting that points at the folder holding cheat files
 msgctxt "#35321"
 msgid "Cheats folder"
-msgstr ""
+msgstr "Petukoodide kaust"
 
 #. Help text for the cheats folder setting
 msgctxt "#35322"
 msgid "Set a custom folder containing libretro cheats, or install cheats in the Add-on Manager."
-msgstr ""
+msgstr "Määra kohandatud kaust, mis sisaldab libretro petukoode, või paigalda petukoodid lisamoodulihalduris."
 
 #. Shown when no cheat pack matches the current game
 msgctxt "#35323"
 msgid "No cheats found for this game"
-msgstr ""
+msgstr "Selle mängu jaoks ei leitud petukoode"
 
 #. Cheat-pack button and heading of the pack-selection dialog
 msgctxt "#35324"
 msgid "Cheat pack..."
-msgstr ""
+msgstr "Petukoodide pakett..."
 
 #. Multiple packs contain the current game's exact cheat filename
 msgctxt "#35325"
 msgid "Multiple cheat packs match this game. Choose one to load its cheats."
-msgstr ""
+msgstr "Selle mänguga sobib mitu petukoodide paketti. Vali üks, et selle petukoodid laadida."
 
 #. Enabled-cheat count, singular
 msgctxt "#35326"
 msgid "1 cheat enabled"
-msgstr ""
+msgstr "1 petukood lubatud"
 
 #. Enabled-cheat count, including zero
 #, c++-format
 msgctxt "#35327"
 msgid "{0:d} cheats enabled"
-msgstr ""
+msgstr "{0:d} petukoodi lubatud"
 
 #. Shown when a matching pack has no usable cheats
 msgctxt "#35328"
 msgid "0 cheats available"
-msgstr ""
+msgstr "0 petukoodi saadaval"
 
 # empty strings from id 35313 to 35330
 #. Label of the game OSD button that opens the leaderboards
@@ -15862,239 +15862,239 @@ msgstr "Edetabelid on ainult lugemiseks, kuni see emulaator on heaks kiidetud ha
 #. Shown when the player is not signed in
 msgctxt "#35333"
 msgid "Sign in to RetroAchievements to see leaderboards"
-msgstr ""
+msgstr "Logi sisse RetroAchievementsi, et näha edetabeleid"
 
 #. Shown when the game defines none
 msgctxt "#35334"
 msgid "This game has no leaderboards"
-msgstr ""
+msgstr "Sellel mängul pole edetabeleid"
 
 #. How a time-based leaderboard ranks, lowest first
 msgctxt "#35335"
 msgid "Fastest time"
-msgstr ""
+msgstr "Kiireim aeg"
 
 #. How a time-based leaderboard ranks, highest first
 msgctxt "#35336"
 msgid "Longest time"
-msgstr ""
+msgstr "Pikim aeg"
 
 #. How a scored leaderboard ranks, lowest first
 msgctxt "#35337"
 msgid "Lowest score"
-msgstr ""
+msgstr "Madalaim skoor"
 
 #. How a scored leaderboard ranks, highest first
 msgctxt "#35338"
 msgid "Highest score"
-msgstr ""
+msgstr "Kõrgeim skoor"
 
 #. How many players have submitted to a leaderboard, {0:d} is the number of entries
 msgctxt "#35339"
 msgid "{0:d} entries"
-msgstr ""
+msgstr "{0:d} kirjet"
 
 #. Where the player stands on a leaderboard, {0:d} is their rank
 msgctxt "#35340"
 msgid "Your rank: {0:d}"
-msgstr ""
+msgstr "Sinu koht: {0:d}"
 
 #. Shown when the player has never submitted to a leaderboard
 msgctxt "#35341"
 msgid "Not ranked"
-msgstr ""
+msgstr "Pole edetabelis"
 
 #. Shown while a leaderboard's entries are being fetched
 msgctxt "#35342"
 msgid "Loading standings..."
-msgstr ""
+msgstr "Edetabeli laadimine..."
 
 #. Shown when the request for a leaderboard's entries failed
 msgctxt "#35343"
 msgid "The standings could not be loaded"
-msgstr ""
+msgstr "Edetabeli andmeid ei õnnestunud laadida"
 
 #. Column heading for a player's position on a leaderboard
 msgctxt "#35344"
 msgid "Rank"
-msgstr ""
+msgstr "Koht"
 
 #. Column heading for a leaderboard value
 msgctxt "#35345"
 msgid "Score"
-msgstr ""
+msgstr "Skoor"
 
 #. A leaderboard entry submitted one day ago
 msgctxt "#35346"
 msgid "Yesterday"
-msgstr ""
+msgstr "Eile"
 
 #. How long ago a leaderboard entry was submitted, {0:d} is the number of days
 msgctxt "#35347"
 msgid "{0:d} days ago"
-msgstr ""
+msgstr "{0:d} päeva tagasi"
 
 #. How long ago a leaderboard entry was submitted, {0:d} is the number of months
 msgctxt "#35348"
 msgid "{0:d} months ago"
-msgstr ""
+msgstr "{0:d} kuud tagasi"
 
 #. How long ago a leaderboard entry was submitted, {0:d} is the number of years
 msgctxt "#35349"
 msgid "{0:d} years ago"
-msgstr ""
+msgstr "{0:d} aastat tagasi"
 
 #. Heading for the player's own standing on a leaderboard
 msgctxt "#35350"
 msgid "Your best"
-msgstr ""
+msgstr "Sinu parim"
 
 # empty string with ID 35351
 #. A leaderboard entry submitted last month
 msgctxt "#35352"
 msgid "Last month"
-msgstr ""
+msgstr "Eelmisel kuul"
 
 #. A leaderboard entry submitted last year
 msgctxt "#35353"
 msgid "Last year"
-msgstr ""
+msgstr "Eelmisel aastal"
 
 #. Notification heading when a leaderboard attempt begins
 msgctxt "#35354"
 msgid "Leaderboard attempt started"
-msgstr ""
+msgstr "Edetabeli katse algas"
 
 #. Notification heading when a leaderboard attempt is abandoned
 msgctxt "#35355"
 msgid "Leaderboard attempt failed"
-msgstr ""
+msgstr "Edetabeli katse nurjus"
 
 #. Notification heading when a leaderboard score is sent to the server
 msgctxt "#35356"
 msgid "Leaderboard attempt submitted"
-msgstr ""
+msgstr "Edetabeli katse esitatud"
 
 #. Where a submitted leaderboard score placed, {0:d} is the rank and {1:d} the number of entries
 msgctxt "#35357"
 msgid "Your rank: {0:d} of {1:d}"
-msgstr ""
+msgstr "Sinu koht: {0:d} / {1:d}"
 
 #. Shown when a submitted score did not beat the player's existing best, {0:s} is that best
 msgctxt "#35358"
 msgid "Your best is still {0:s}"
-msgstr ""
+msgstr "Sinu parim on endiselt {0:s}"
 
 #. Setting to show the achievement being attempted over the game
 msgctxt "#35364"
 msgid "Challenge indicator"
-msgstr ""
+msgstr "Väljakutse näidik"
 
 #. Short form of "Challenge indicator" for the in-game achievements dialog
 msgctxt "#35365"
 msgid "Indicator"
-msgstr ""
+msgstr "Näidik"
 
 #. Help text for the challenge indicator setting
 msgctxt "#35366"
 msgid "Show a challenge indicator in the corner of the screen while an achievement attempt is active."
-msgstr ""
+msgstr "Kuva saavutuse katse ajal ekraani nurgas väljakutse näidikut."
 
 #. Shown in the achievements dialog to someone without a RetroAchievements account
 msgctxt "#35367"
 msgid "Scan to create a free RetroAchievements account"
-msgstr ""
+msgstr "Skaneeri, et luua tasuta RetroAchievementsi konto"
 
 #. Says what an account is for, under the sign-up QR code
 msgctxt "#35368"
 msgid "Earn achievements, track your progress and compare with other players."
-msgstr ""
+msgstr "Teeni saavutusi, jälgi oma edenemist ja võrdle end teiste mängijatega."
 
 #. Shown in place of a leaderboard's standings when nobody has entered it
 msgctxt "#35369"
 msgid "Nobody has submitted an entry to this leaderboard yet"
-msgstr ""
+msgstr "Sellele edetabelile ei ole veel ühtegi tulemust esitatud"
 
 #. Shown when the list of a game's leaderboards could not be fetched
 msgctxt "#35370"
 msgid "The leaderboards could not be loaded"
-msgstr ""
+msgstr "Edetabeleid ei õnnestunud laadida"
 
 #. Settings action that opens the RetroAchievements account sign-up QR code
 msgctxt "#35371"
 msgid "Create a free account"
-msgstr ""
+msgstr "Loo tasuta konto"
 
 #. Leaderboard participation count; {0} is a number formatted for the current region
 msgctxt "#35372"
 msgid "{0} entry"
-msgstr ""
+msgstr "{0} tulemus"
 
 #. Leaderboard participation count; {0} is a number formatted for the current region
 msgctxt "#35373"
 msgid "{0} entries"
-msgstr ""
+msgstr "{0} tulemust"
 
 #. Heading for the player's standing in the leaderboard
 msgctxt "#35374"
 msgid "Your entry"
-msgstr ""
+msgstr "Sinu tulemus"
 
 #. Leaderboard column heading for time since submission
 msgctxt "#35375"
 msgid "Submitted"
-msgstr ""
+msgstr "Esitatud"
 
 #. Player standing when the leaderboard has loaded and the player has no entry
 msgctxt "#35376"
 msgid "Not submitted"
-msgstr ""
+msgstr "Esitamata"
 
 #. Label introducing the signed-in player's leaderboard standing
 msgctxt "#35377"
 msgid "You:"
-msgstr ""
+msgstr "Sina:"
 
 #. Setting to show games a few frames ahead to reduce input lag
 msgctxt "#35378"
 msgid "Enable run-ahead"
-msgstr ""
+msgstr "Luba ettearvamine"
 
 #. Help text for setting "Enable run-ahead" of label #35378
 msgctxt "#35379"
 msgid "Make games respond sooner to the controller by running the emulator ahead and showing a frame from the future. This suits 8-bit and 16-bit systems. Systems with large save states, such as the PlayStation, may slow down."
-msgstr ""
+msgstr "Muuda mängud puldile kiiremini reageerivaks, käitades emulaatorit ettepoole ja kuvades tulevase kaadri. See sobib 8- ja 16-bitistele süsteemidele. Suurte salvestusseisudega süsteemid, nagu PlayStation, võivad aeglustuda."
 
 #. Setting for how many frames to run ahead
 msgctxt "#35380"
 msgid "Frames to run ahead"
-msgstr ""
+msgstr "Ettearvatavate kaadrite arv"
 
 #. Help text for setting "Frames to run ahead" of label #35380
 msgctxt "#35381"
 msgid "Each frame removes one frame of delay, as long as the game has that much delay to remove. Going further skips the first frames of each move instead. Start at one, and raise it only if the game still responds late."
-msgstr ""
+msgstr "Iga kaader eemaldab ühe kaadri viivituse, seni kuni mängul on nii palju viivitust eemaldada. Edasi minnes jäetakse selle asemel vahele iga liigutuse esimesed kaadrid. Alusta ühest ja suurenda seda ainult siis, kui mäng reageerib endiselt hilinemisega."
 
 #. Format for the run-ahead frames slider, e.g. "2 frames"
 msgctxt "#35382"
 msgid "{0:d} frames"
-msgstr ""
+msgstr "{0:d} kaadrit"
 
 # empty strings from id 35383 to 35399
 #. Heading of the notification when a player's controller disconnects during a game
 msgctxt "#35400"
 msgid "Controller disconnected"
-msgstr ""
+msgstr "Pult on lahti ühendatud"
 
 #. Heading of the notification when a player's controller is low on battery
 msgctxt "#35401"
 msgid "Controller battery low"
-msgstr ""
+msgstr "Puldi aku on tühi"
 
 #. Text of the notification when a player's controller is low on battery. {0} is the player number, {1} the charge in percent
 msgctxt "#35402"
 msgid "Player {0}'s controller has {1}% left"
-msgstr ""
+msgstr "Mängija {0} puldi akust on {1}% alles"
 
 #. Text of the notification when a player's controller disconnects during a game. {} is the player number
 msgctxt "#35403"
@@ -18114,8 +18114,8 @@ msgstr "Vali see suvand, et lubada 3:2 värskendussageduste ühtlustamine (23,97
 
 #. Description of setting with label #14128 "Whitelist"
 msgctxt "#36445"
-msgid "Select this option to allow using double refresh rates (playing 29.97 FPS video on a 59.94 Hz monitor or playing 30 FPS video on a 60 Hz monitor). You may want to use this option if your monitor doesn't have a 29.97 Hz or 30 Hz mode."
-msgstr "Vali see suvand, et lubada kasutada topeltvärskendussagedust (29.97 k/s video esitamine 59,94 Hz monitoril või 30 k/s video esitamine 60 Hz monitoril). Võid soovida seda valikut kasutada, kui monitoril pole 29.97 Hz või 30 Hz režiimi."
+msgid "Select this option to allow using double refresh rates (for example, playing 25 FPS video at 50 Hz, 29.97 FPS video at 59.94 Hz, or 30 FPS video at 60 Hz). This can be useful if your display does not support a refresh rate equal to the video frame rate."
+msgstr ""
 
 #. Value of the track order settings #36448 #36450 #36452
 msgctxt "#36446"
@@ -21178,7 +21178,7 @@ msgstr ""
 
 #. Help text for setting with label #40809 "Detect content aspect ratio"
 msgctxt "#40810"
-msgid "Measure the picture area of each video ahead of playback. DVDs and internet streams are skipped."
+msgid "Find the picture area inside the frame of each video. The settings below choose how."
 msgstr ""
 
 #. Label for setting "videoscreen.contentgeometryonscan"
@@ -21188,7 +21188,7 @@ msgstr ""
 
 #. Help text for setting with label #40811 "Measure titles away from playback"
 msgctxt "#40812"
-msgid "Sample a title to find its picture area: before it plays, as a library scan adds it, and in the background afterwards. Measuring a whole library takes hours. With this off, the shape is whatever live detection reads from the picture while it plays."
+msgid "Measure a title before it plays, as a library scan adds it, and in the background afterwards. Measuring a whole library takes hours. Some sources cannot be measured, such as DVDs and internet streams."
 msgstr ""
 
 #. Label for setting "videoscreen.scancontentgeometry"
@@ -21452,6 +21452,20 @@ msgstr ""
 msgctxt "#40869"
 msgid "The repository does not support this version of Kodi."
 msgstr ""
+
+#. Context menu item for navigating to an artist from a music library album or song
+msgctxt "#40870"
+msgid "Go to artist"
+msgstr ""
+
+#. Context menu item for navigating to the full album from a music library album or song
+msgctxt "#40871"
+msgid "Go to album"
+msgstr ""
+
+#~ msgctxt "#36445"
+#~ msgid "Select this option to allow using double refresh rates (playing 29.97 FPS video on a 59.94 Hz monitor or playing 30 FPS video on a 60 Hz monitor). You may want to use this option if your monitor doesn't have a 29.97 Hz or 30 Hz mode."
+#~ msgstr "Vali see suvand, et lubada kasutada topeltvärskendussagedust (29.97 k/s video esitamine 59,94 Hz monitoril või 30 k/s video esitamine 60 Hz monitoril). Võid soovida seda valikut kasutada, kui monitoril pole 29.97 Hz või 30 Hz režiimi."
 
 #~ msgctxt "#216"
 #~ msgid "Zoom amount"
